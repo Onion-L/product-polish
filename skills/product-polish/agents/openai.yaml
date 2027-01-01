@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product Polish"
+  short_description: "Review and improve selected areas of the product experience"
+  default_prompt: "Use $product-polish. If I haven't specified a scope, ask me to select one or more areas first."
+policy:
+  allow_implicit_invocation: false
